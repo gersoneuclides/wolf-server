@@ -1,0 +1,15 @@
+{
+  "name": "wolfstream-server",
+  "description": "Fila central + claim atomico (WOLFSTREAM) - servidor Node standalone, sem Firebase Functions",
+  "version": "1.0.0",
+  "engines": { "node": ">=18" },
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "firebase-admin": "^12.6.0"
+  },
+  "private": true
+}
